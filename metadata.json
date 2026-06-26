@@ -1,0 +1,6 @@
+{
+  "name": "Dan Sai Adventure",
+  "description": "เกมผจญภัยผีตาโขนเมืองด่านซ้าย พร้อมหน้าจอเริ่มเกมและระบบตั้งค่าปุ่มควบคุมแบบกำหนดเอง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
